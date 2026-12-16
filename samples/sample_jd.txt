@@ -1,0 +1,22 @@
+Senior Backend Engineer (Python / Cloud Platform) — NovaScale AI
+
+About the Role:
+NovaScale AI is looking for a Backend Engineer to design, scale, and operate the core APIs and asynchronous job pipelines powering our enterprise document intelligence platform.
+
+Required Qualifications:
+- 3+ years of production experience building backend services in Python (FastAPI or Django).
+- Strong proficiency with PostgreSQL, schema design, and query performance tuning.
+- Hands-on experience containerizing and deploying services with Docker and Kubernetes (EKS or GKE).
+- Experience with asynchronous task queues (Celery, RabbitMQ, or SQS) for long-running workloads.
+- Familiarity with CI/CD pipelines, automated testing (pytest), and observability tools (Prometheus, Grafana, or Datadog).
+- Strong communication skills and experience collaborating across product and frontend teams.
+
+Preferred / Nice-to-Have Qualifications:
+- Experience integrating LLM APIs (OpenAI, Anthropic) or building RAG pipelines.
+- Infrastructure-as-Code experience with Terraform.
+- Exposure to event streaming with Apache Kafka.
+
+What You Will Do:
+- Architect low-latency REST APIs and background worker pipelines in Python.
+- Improve system reliability, monitoring, and SLO alerting across AWS production clusters.
+- Partner with ML engineers to serve model inference endpoints reliably at scale.

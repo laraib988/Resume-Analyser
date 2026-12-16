@@ -1,0 +1,31 @@
+ALEXANDER CHEN
+San Francisco, CA | alex.chen@email.com | github.com/alexchen-dev | linkedin.com/in/alexchendev
+
+SUMMARY
+Backend-focused Software Engineer with 3+ years of experience building Python web services, REST APIs, and data pipelines. Passionate about clean architecture, automated testing, and reliable cloud deployments.
+
+TECHNICAL SKILLS
+Languages: Python, SQL, JavaScript, Bash
+Frameworks & Libraries: FastAPI, Django, Pydantic, SQLAlchemy, pytest
+Databases & Messaging: PostgreSQL, Redis
+Cloud & DevOps: AWS (EC2, S3, RDS), GitHub Actions, Linux, Git
+
+EXPERIENCE
+Software Engineer | Nimbus Analytics | San Francisco, CA | Mar 2023 – Present
+- Built and maintained customer-facing REST APIs in FastAPI serving 120k+ daily requests with 99.9% uptime.
+- Optimized slow PostgreSQL reporting queries and added composite indexes, cutting p95 endpoint latency from 840ms to 210ms.
+- Implemented automated CI test suites with pytest and GitHub Actions, raising unit test coverage from 48% to 82%.
+- Collaborated with product managers and frontend engineers to ship a self-serve CSV export pipeline backed by S3.
+
+Junior Backend Developer | BrightCart Commerce | Remote | Jun 2021 – Feb 2023
+- Developed Django order-management endpoints and integrated Stripe webhook handlers for payment reconciliation.
+- Built Redis caching for product catalog lookups, reducing database read load during flash sales.
+- Assisted senior engineers with production incident triage and wrote runbooks for common API errors.
+
+PROJECTS
+OpenPulse Telemetry | Python, FastAPI, PostgreSQL
+- Built a lightweight service-health tracker that ingests JSON heartbeats and alerts via Slack webhooks.
+
+EDUCATION
+B.S. in Computer Science | University of California, Davis | 2021
+Relevant Coursework: Data Structures, Databases, Operating Systems, Distributed Systems
