@@ -5,11 +5,7 @@ Upload your resume (PDF, DOCX, or TXT) and paste a target job description to get
 
 ---
 
-## 📸 Screenshots
 
-> _Add screenshots or a screen recording of the Input view, Step Progress loading state, and Results Dashboard here._
-
----
 
 ## ✨ What Was Built
 
